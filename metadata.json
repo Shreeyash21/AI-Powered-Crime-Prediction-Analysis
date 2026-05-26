@@ -1,0 +1,10 @@
+{
+  "name": "Crime Prediction & Analysis System",
+  "description": "An AI-powered crime prediction and analysis platform using data science, geospatial analytics, and machine learning to forecast trends and improve public safety.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
